@@ -3,6 +3,8 @@ The Vuk programming language
 
 VɅK, esoterically (but not really) from "Volapük", is a WIP programming language I am making. It is inspired by leetcode challenges, code golf, haskell, apl, and python. Whenever I imagine an algorithm I am often disturbed by how much effort this takes to translate into a real solution. Vuk is supposed to fix that. Along with some other things.
 
+It is unrelated to https://en.wikipedia.org/wiki/Vuk_(computer), the first result when I google "vuk programming language"; and unrelated to many other vuks in computing.
+
 This is very WIP and everything here is subject to change. I might even abandon the whole project and just double-down on haskell or ML, who knows?
 
 Vuk is interpreted (actually I haven't even written the interpreter yet) in python (lol). It could be compiled and optimized. I may one day add total type inference to it, to allow for typechecking without type annotations.
